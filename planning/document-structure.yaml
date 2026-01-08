@@ -1,0 +1,171 @@
+project:
+  title: "Claude-Mem"
+  description: "持久化内存压缩系统，为 Claude Code 构建。自动捕获工具使用观察、生成语义摘要，并在跨会话时保持上下文连续性。"
+
+documents:
+  - title: "简介"
+    description: "Claude-Mem 项目介绍、核心特性和工作原理"
+    path: "/introduction"
+    sourcePaths:
+      - "sources/claude-mem/README.md"
+      - "sources/claude-mem/docs/public/introduction.mdx"
+    icon: "lucide:home"
+
+  - title: "快速开始"
+    description: "快速安装 Claude-Mem 并开始使用"
+    path: "/quick-start"
+    sourcePaths:
+      - "sources/claude-mem/README.md"
+      - "sources/claude-mem/docs/public/installation.mdx"
+    icon: "lucide:rocket"
+
+  - title: "核心概念"
+    description: "理解 Claude-Mem 的关键概念和设计理念"
+    path: "/core-concepts"
+    sourcePaths:
+      - "sources/claude-mem/docs/public/context-engineering.mdx"
+      - "sources/claude-mem/docs/public/progressive-disclosure.mdx"
+    icon: "lucide:lightbulb"
+    children:
+      - title: "上下文工程"
+        description: "AI 代理上下文优化的核心原则"
+        path: "/core-concepts/context-engineering"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/context-engineering.mdx"
+
+      - title: "渐进式披露"
+        description: "Claude-Mem 的上下文启动策略哲学"
+        path: "/core-concepts/progressive-disclosure"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/progressive-disclosure.mdx"
+
+  - title: "使用指南"
+    description: "Claude-Mem 功能使用的详细说明"
+    path: "/usage"
+    sourcePaths:
+      - "sources/claude-mem/docs/public/usage/"
+    icon: "lucide:book-open"
+    children:
+      - title: "入门教程"
+        description: "Claude-Mem 如何自动工作"
+        path: "/usage/getting-started"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/usage/getting-started.mdx"
+
+      - title: "MCP 搜索工具"
+        description: "使用自然语言查询项目历史记忆"
+        path: "/usage/search-tools"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/usage/search-tools.mdx"
+          - "sources/claude-mem/README.md"
+
+      - title: "Web 查看器"
+        description: "实时查看和管理记忆流"
+        path: "/usage/web-viewer"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/usage/web-viewer.mdx"
+
+      - title: "隐私控制"
+        description: "使用标签保护敏感信息"
+        path: "/usage/privacy-controls"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/usage/privacy-controls.mdx"
+
+      - title: "上下文配置"
+        description: "自定义上下文注入行为"
+        path: "/usage/context-configuration"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/usage/context-configuration.mdx"
+
+      - title: "多项目管理"
+        description: "管理多个项目的记忆"
+        path: "/usage/multi-project"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/usage/multi-project.mdx"
+
+  - title: "架构设计"
+    description: "系统组件、数据流和技术架构"
+    path: "/architecture"
+    sourcePaths:
+      - "sources/claude-mem/docs/public/architecture/"
+      - "sources/claude-mem/docs/public/architecture-evolution.mdx"
+      - "sources/claude-mem/docs/public/hooks-architecture.mdx"
+    icon: "lucide:boxes"
+    children:
+      - title: "系统概述"
+        description: "核心组件和数据流"
+        path: "/architecture/overview"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/architecture/overview.mdx"
+
+      - title: "架构演进"
+        description: "从 v3 到 v5 的技术演变历程"
+        path: "/architecture/evolution"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/architecture-evolution.mdx"
+
+      - title: "生命周期钩子"
+        description: "7 个钩子脚本的工作机制"
+        path: "/architecture/hooks"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/architecture/hooks.mdx"
+          - "sources/claude-mem/docs/public/hooks-architecture.mdx"
+
+      - title: "Worker 服务"
+        description: "HTTP API 和 Bun 进程管理"
+        path: "/architecture/worker-service"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/architecture/worker-service.mdx"
+          - "sources/claude-mem/src/services/"
+
+      - title: "数据库设计"
+        description: "SQLite 模式和 FTS5 全文搜索"
+        path: "/architecture/database"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/architecture/database.mdx"
+
+      - title: "搜索架构"
+        description: "Chroma 向量数据库的混合搜索实现"
+        path: "/architecture/search"
+        sourcePaths:
+          - "sources/claude-mem/docs/public/architecture/search-architecture.mdx"
+
+  - title: "配置参考"
+    description: "环境变量、设置文件和配置选项"
+    path: "/configuration"
+    sourcePaths:
+      - "sources/claude-mem/docs/public/configuration.mdx"
+    icon: "lucide:settings"
+
+  - title: "测试版功能"
+    description: "实验性功能，包括无尽模式"
+    path: "/beta-features"
+    sourcePaths:
+      - "sources/claude-mem/docs/public/beta-features.mdx"
+      - "sources/claude-mem/docs/public/endless-mode.mdx"
+      - "sources/claude-mem/docs/public/modes.mdx"
+    icon: "lucide:flask"
+
+  - title: "Cursor 集成"
+    description: "在 Cursor 编辑器中使用 Claude-Mem"
+    path: "/cursor-integration"
+    sourcePaths:
+      - "sources/claude-mem/cursor-hooks/"
+      - "sources/claude-mem/docs/public/cursor/"
+    icon: "lucide:code-2"
+
+  - title: "开发指南"
+    description: "构建、测试和贡献流程"
+    path: "/development"
+    sourcePaths:
+      - "sources/claude-mem/docs/public/development.mdx"
+      - "sources/claude-mem/package.json"
+      - "sources/claude-mem/tests/"
+    icon: "lucide:wrench"
+
+  - title: "故障排除"
+    description: "常见问题诊断和解决方案"
+    path: "/troubleshooting"
+    sourcePaths:
+      - "sources/claude-mem/docs/public/troubleshooting.mdx"
+    icon: "lucide:life-buoy"
