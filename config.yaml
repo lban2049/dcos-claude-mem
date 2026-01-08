@@ -1,0 +1,19 @@
+# Workspace metadata
+workspaceVersion: "1.0"
+createdAt: "2026-01-08T03:54:00Z"
+
+# Project information
+projectName: "claude-mem"
+projectDesc: "持久化内存压缩系统，为 Claude Code 构建。自动捕获工具使用观察、生成语义摘要，并在跨会话时保持上下文连续性。"
+locale: "zh"
+
+# Source repository (as git submodule)
+source:
+  type: "git-submodule"
+  path: "sources/claude-mem"
+  url: "https://github.com/thedotmack/claude-mem"
+  branch: "main"
+
+# Documentation settings (for publish)
+projectLogo: "" 
+translateLanguages: []

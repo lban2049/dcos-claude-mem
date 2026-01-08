@@ -1,0 +1,3 @@
+[submodule "sources/claude-mem"]
+	path = sources/claude-mem
+	url = https://github.com/thedotmack/claude-mem
