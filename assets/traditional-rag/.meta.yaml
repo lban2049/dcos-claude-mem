@@ -11,3 +11,12 @@ documents:
     hash: 1e74533eaf282dc958182a12dc1a62dcf71af81a115ccc84f2d0118cdad830bf
 languages:
   - zh
+  - en
+  - ja
+translations:
+  en:
+    sourceHash: 29da803e25aabc6e14eca11ba8b1bfa9adce4b584d05fc7e4fb4f6ac16e149b4
+    translatedAt: 2026-01-08T05:57:33.055Z
+  ja:
+    sourceHash: 29da803e25aabc6e14eca11ba8b1bfa9adce4b584d05fc7e4fb4f6ac16e149b4
+    translatedAt: 2026-01-08T06:00:16.497Z

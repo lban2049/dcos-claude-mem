@@ -1,3 +1,14 @@
 kind: doc
 source: zh
 default: zh
+languages:
+  - zh
+  - en
+  - ja
+translations:
+  en:
+    sourceHash: 2cba48ab937e5309123f69d58c7a7c13b46f733571cb98e996b67b6e851fd100
+    translatedAt: 2026-01-08T05:17:02.592Z
+  ja:
+    sourceHash: 2cba48ab937e5309123f69d58c7a7c13b46f733571cb98e996b67b6e851fd100
+    translatedAt: 2026-01-08T05:17:08.095Z

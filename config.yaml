@@ -16,10 +16,14 @@ source:
 
 # Documentation settings (for publish)
 projectLogo: https://avatars.githubusercontent.com/u/683968?v=4
-translateLanguages: []
+# A list of languages to translate the documentation to
+translateLanguages:
+  - en
+  - ja
 
-# Multi-language project info (for publish)
-title:
-  zh: "Claude-Mem"
-desc:
-  zh: "持久化内存压缩系统，为 Claude Code 构建。自动捕获工具使用观察、生成语义摘要，并在跨会话时保持上下文连续性。"
+appUrl: https://bbqa6fhpf6d34dhv6aadz5fqwz7bs6t6kkvv3lhmok4.did.abtnet.io
+boardId: claude-mem
+# Checkout ID for document deployment service
+checkoutId: ""
+# Should sync branding for documentation
+shouldSyncBranding: ""
