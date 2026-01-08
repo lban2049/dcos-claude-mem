@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: data-flow-diagram
+  key: data-flow
+  desc: 数据流图，展示从工具使用捕获、观察存储、处理提取、搜索索引到上下文注入的完整数据流程
+generation:
+  createdAt: 2026-01-08T04:11:39.577Z
+  shared: false
+documents:
+  - path: architecture
+    hash: ec736260031bec9b0734647de7312b58012e27a1447ebbf7d491f0a8a9a3dfc4
+languages:
+  - zh

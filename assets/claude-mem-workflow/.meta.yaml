@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: workflow-diagram
+  key: claude-mem-workflow
+  desc: Claude-Mem 工作流程图，展示从会话开始、用户提示、工具执行、Worker 处理到会话结束的完整流程
+generation:
+  createdAt: 2026-01-08T04:11:03.833Z
+  shared: false
+documents:
+  - path: introduction
+    hash: eb0ac2054ed4bbf4ce46efc4503cfd69bf165b5205f35cf4ce78b2926a0746e0
+languages:
+  - zh

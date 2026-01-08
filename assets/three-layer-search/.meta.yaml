@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: three-layer-workflow
+  key: three-layer-search
+  desc: 三层搜索工作流程图，展示从搜索索引到时间线上下文再到完整详情的渐进式披露过程，并标注每层的 token 成本
+generation:
+  createdAt: 2026-01-08T04:11:39.483Z
+  shared: false
+documents:
+  - path: usage/search-tools
+    hash: 2cba48ab937e5309123f69d58c7a7c13b46f733571cb98e996b67b6e851fd100
+languages:
+  - zh

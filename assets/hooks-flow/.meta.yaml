@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: hooks-data-flow
+  key: hooks-flow
+  desc: 钩子数据流图，展示从 Claude Code 到钩子脚本、数据库、Worker 服务的数据流向
+generation:
+  createdAt: 2026-01-08T04:12:34.730Z
+  shared: false
+documents:
+  - path: architecture/hooks
+    hash: 6e83271ff3f6b3142cf2aa97b5e7d1d7c6ce91ec256ed5c96d45172594da33ff
+languages:
+  - zh

@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: sub-agent-architecture
+  key: sub-agent-arch
+  desc: 子代理架构图，展示主代理协调多个专门的子代理，每个子代理有独立的上下文窗口，并返回压缩摘要
+generation:
+  createdAt: 2026-01-08T04:11:05.497Z
+  shared: false
+documents:
+  - path: core-concepts/context-engineering
+    hash: 77436f49186d9cece12ff55f1816307425191d93ea91904ed232c004c2f701e3
+languages:
+  - zh

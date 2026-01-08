@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: system-components
+  key: system-components
+  desc: 系统组件图，展示插件钩子、Worker 服务、数据库层、MCP 工具和 Web 查看器的架构关系
+generation:
+  createdAt: 2026-01-08T04:12:22.578Z
+  shared: false
+documents:
+  - path: architecture/overview
+    hash: 28e23ad55b0a6fc605fbe98685269256517adcf72e6644c7da225aefb13015c8
+languages:
+  - zh

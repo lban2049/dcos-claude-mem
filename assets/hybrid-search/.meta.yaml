@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: hybrid-search
+  key: hybrid-search
+  desc: 混合搜索流程图，展示 FTS5 关键词搜索和 Chroma 语义搜索的组合策略和结果合并
+generation:
+  createdAt: 2026-01-08T04:12:51.738Z
+  shared: false
+documents:
+  - path: architecture/search
+    hash: 8cd32b3fa5363549c7a68a6b9d5507955b19d4248f0872619bf980f2baf1cec5
+languages:
+  - zh

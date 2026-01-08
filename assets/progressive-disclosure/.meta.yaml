@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: progressive-disclosure-flow
+  key: progressive-disclosure
+  desc: 渐进式披露流程图，展示从索引到按需获取详情的三层架构：索引层、详情层和深入层
+generation:
+  createdAt: 2026-01-08T04:11:04.423Z
+  shared: false
+documents:
+  - path: core-concepts/progressive-disclosure
+    hash: 1e74533eaf282dc958182a12dc1a62dcf71af81a115ccc84f2d0118cdad830bf
+languages:
+  - zh

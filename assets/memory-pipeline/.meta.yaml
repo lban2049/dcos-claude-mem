@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: memory-pipeline
+  key: memory-pipeline
+  desc: 记忆管道流程图，展示从工具执行到数据库存储再到下一会话检索的完整流程
+generation:
+  createdAt: 2026-01-08T04:12:17.716Z
+  shared: false
+documents:
+  - path: architecture/overview
+    hash: 28e23ad55b0a6fc605fbe98685269256517adcf72e6644c7da225aefb13015c8
+languages:
+  - zh

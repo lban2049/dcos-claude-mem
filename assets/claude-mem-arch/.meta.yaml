@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: architecture-overview
+  key: claude-mem-arch
+  desc: Claude-Mem 系统架构图，展示生命周期钩子、Worker 服务、SQLite 数据库、Chroma 向量数据库和 Web 查看器之间的关系和数据流
+generation:
+  createdAt: 2026-01-08T04:11:48.134Z
+  shared: false
+documents:
+  - path: architecture
+    hash: ec736260031bec9b0734647de7312b58012e27a1447ebbf7d491f0a8a9a3dfc4
+languages:
+  - zh

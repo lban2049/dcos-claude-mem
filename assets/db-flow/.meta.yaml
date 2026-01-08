@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: database-flow
+  key: db-flow
+  desc: 数据库数据流图，展示从钩子写入、Worker 处理、索引更新到查询检索的完整流程
+generation:
+  createdAt: 2026-01-08T04:12:52.888Z
+  shared: false
+documents:
+  - path: architecture/database
+    hash: 0578d0d4fc4d91d025f45dfbd77a921364932fe18c0599ee64d767640b1f8160
+languages:
+  - zh

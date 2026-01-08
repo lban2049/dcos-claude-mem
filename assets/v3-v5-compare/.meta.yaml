@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: v3-vs-v5-comparison
+  key: v3-v5-compare
+  desc: v3 和 v5 架构对比图，展示传统 RAG 和渐进式披露的 token 消耗和相关性差异
+generation:
+  createdAt: 2026-01-08T04:12:33.086Z
+  shared: false
+documents:
+  - path: architecture/evolution
+    hash: 02e9def61dd9b0d04a6f615b181154517a1bfa294c09b040def142d3e3083bfa
+languages:
+  - zh

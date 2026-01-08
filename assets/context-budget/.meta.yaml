@@ -1,0 +1,13 @@
+kind: image
+slot:
+  id: context-budget-diagram
+  key: context-budget
+  desc: 展示随着上下文长度增加，LLM 注意力预算耗尽的图表，X 轴为上下文长度，Y 轴为模型准确性，曲线呈下降趋势
+generation:
+  createdAt: 2026-01-08T04:11:56.966Z
+  shared: false
+documents:
+  - path: core-concepts/context-engineering
+    hash: 77436f49186d9cece12ff55f1816307425191d93ea91904ed232c004c2f701e3
+languages:
+  - zh
